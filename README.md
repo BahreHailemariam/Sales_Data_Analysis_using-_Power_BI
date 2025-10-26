@@ -506,3 +506,8 @@ Some limitations of this project are-
 * [How to Convert Month Number to Month Name in Excel](https://spreadsheetplanet.com/convert-month-number-to-name-excel/)
 * [How to Calculate Correlation Coefficient in Excel (2 Easy Ways)](https://trumpexcel.com/correlation-coefficient-excel/)
 * [Time Series Forecasting Example in RStudio](https://www.youtube.com/watch?v=dBNy_A6Zpcc)
+
+## 👤 Author
+**Bahre Hailemariam**  
+📍 *Data Analyst & BI Developer \| 4+ Years Experience*\
+📩 [Email Adress](bahre.hail@gmail.com) | 🌐[Portfolio](https://bahre-hailemariam-data-analyst.crd.co/) |💼[LinkedIn](https://www.linkedin.com/in/bahre-hailemariam/) | 📊[GitHub](https://github.com/BahreHailemariam)
